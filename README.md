@@ -151,3 +151,4 @@ This boilerplate is pre-configured for deployment on Render via the `render.yaml
 2. Render will run `./render_build.sh` to build your frontend and setup backend dependencies.
 3. The server starts using the web server command specified in `Procfile`.
 # Pantilla-FullStacks
+# FullStacks-Template

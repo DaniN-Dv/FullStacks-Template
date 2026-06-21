@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import useGlobalReducer from "../hooks/useGlobalReducer.jsx";
+import reactLogo from "../assets/react-logo.png";
 
 export const Home = () => {
     const { store, dispatch } = useGlobalReducer();
@@ -26,21 +27,25 @@ export const Home = () => {
     }, []);
 
     return (
-        <div className="text-center mt-5">
-            <h1>Hello React + Flask!</h1>
-            <p>
-                <img
-                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1200px-React-icon.svg.png"
-                    style={{ width: "120px" }}
-                    alt="React Logo"
-                />
-            </p>
-            <div className="alert alert-info">
-                {store.message || "Loading message from the backend (make sure your Python backend is running)..."}
+        <div className="container mt-5 flex-grow-1 d-flex align-items-center justify-content-center">
+            <div className="premium-card text-center">
+                <span className="premium-tag">Full-Stack Boilerplate</span>
+                <h1 className="mb-4 text-white">Hello React + Flask!</h1>
+                <div className="my-4">
+                    <img
+                        src={reactLogo}
+                        style={{ width: "80px", animation: "spin 20s linear infinite" }}
+                        alt="React Logo"
+                    />
+                </div>
+                <div className="alert border-0 my-4" style={{ backgroundColor: "rgba(99, 102, 241, 0.12)", color: "#a5b4fc" }}>
+                    <i className="fa-solid fa-server me-2" />
+                    {store.message || "Loading message from the backend (make sure your Python backend is running)..."}
+                </div>
+                <p className="text-secondary small">
+                    Edit <code>src/front/pages/Home.jsx</code> or <code>src/api/routes.py</code> to get started.
+                </p>
             </div>
-            <p>
-                Edit <code>src/front/pages/Home.jsx</code> or <code>src/api/routes.py</code> to get started.
-            </p>
         </div>
     );
 };

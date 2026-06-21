@@ -1,0 +1,56 @@
+# Ignore all files starting with .
+.*
+
+# Track this file .gitignore (do NOT ignore it)
+!.gitignore
+!.github
+!.eslintrc
+!.env.example
+
+# Logs
+*.log
+
+# Do not ignore devcontainer and deploy files
+!.devcontainer
+!.devcontainer/*
+!Dockerfile.render
+!render.yml
+
+# Track config files (do NOT ignore them)
+!composer.json
+!webpack.config.js
+!package.json
+
+# Track readme.md in the root (do NOT ignore it)
+!README.md
+!README.es.md
+
+# Ignore OS generated files
+ehthumbs.db
+Thumbs.db
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Ignore Node modules
+node_modules/
+
+# Ignore virtual environments
+venv/
+.venv/
+
+# Ignore dist/build
+dist/
+build/
+
+# Ignore IDE files
+.idea/
+*.swp
+*.swo
+
+# Database
+*.db
+*.sqlite3
